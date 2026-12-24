@@ -296,8 +296,9 @@ header, #hs, #link, #leads, #leadLines { transition: opacity .45s; }
 body.pure :is(header, .panel, #deck, #tele, #hs, #link, #info, #dims, #leads, #leadLines, #third) { opacity: 0 !important; visibility: hidden !important; pointer-events: none; }
 
 @media (max-width: 1520px) { .read { flex-wrap: wrap; row-gap: 10px; max-width: 720px; } .lapb svg { width: 132px; } }
-@media (max-width: 1260px) { .thumb { display: none; } .bar { flex-wrap: wrap; } .bar #views { margin-left: 0; } }
-@media (max-width: 1600px) { html[lang=en] .bar { flex-wrap: wrap; row-gap: 2px; } html[lang=en] .bar #views { margin-left: 0; } }
+@media (max-width: 1260px) { .thumb { display: none; } }
+@media (max-width: 1540px) { .bar { flex-wrap: wrap; row-gap: 2px; } .bar #views { margin-left: 0; } }
+@media (max-width: 1840px) { html[lang=en] .bar { flex-wrap: wrap; row-gap: 2px; } html[lang=en] .bar #views { margin-left: 0; } }
 @media (max-width: 1060px) { html[lang=en] .key span { width: min-content; } :root { --kx: min(352px, 50vw - 100px); --hw: 150px; } .keys { width: 60px; } .key { width: 60px; } .keys.l { left: calc(50% - var(--hw) - 70px); } .keys.r { left: calc(50% + var(--hw) + 10px); } .rot.tyre .opt { font-size: 12px; } .leds i { width: 13px; } .spd b { font-size: 118px; } .gear > b { font-size: 48px; min-width: 46px; } }
 @media (max-width: 820px), (max-height: 480px) {
   :root { --deck-h: calc(232px + env(safe-area-inset-bottom, 0px)); }
@@ -390,7 +391,7 @@ body.lite .grain, body.lite .vignette { display: none; } body.lite * { backdrop-
   <div><canvas id="ldGame" role="img" aria-label="小游戏：RB22 在维修通道里跳过障碍"></canvas><div class="track"><i id="ldBar"></i></div></div>
   <div class="foot"><button id="ldPlay" type="button">开车</button><button id="ldEnter" type="button" hidden>进入展厅</button><p id="ldHint"></p></div>
 </div>
-<script>window.RB22Web={"app":{"url":"app-885bee3c46.js.gz","size":315464,"sha":"885bee3c468c7688517e02fd860549a44ebe149e1e91126d44f8009b33a0941c"},"plain":{"url":"app-defe468677.js","size":990658,"sha":"defe46867702b9e77a9c075d852e3e74c09c15e613c946e5acd5003becb6297a"},"fonts":"@font-face{font-family:\"UI Han\";font-weight:400;font-display:swap;src:url(rounded-Regular-eecdc884e9.woff2) format(\"woff2\")}\n@font-face{font-family:\"UI Han\";font-weight:500 600;font-display:swap;src:url(rounded-Medium-b22598ec08.woff2) format(\"woff2\")}\n@font-face{font-family:\"UI Han\";font-weight:700 900;font-display:swap;src:url(rounded-Bold-0585c79887.woff2) format(\"woff2\")}","keep":["app-885bee3c46.js.gz","flow-Z-309feb05c3.gz","flow-X-1637ecf262.gz"]}</script>
+<script>window.RB22Web={"app":{"url":"app-2f15caa484.js.gz","size":315647,"sha":"2f15caa484952fd44bc2abae6ed999a72a3fb86ab02de99e293e91f1e569e4a2"},"plain":{"url":"app-aee518a0f5.js","size":991124,"sha":"aee518a0f5a7464c0db7ba62a60dfdbf8c801a3c757edd4c5b6f55ad8fe175ac"},"fonts":"@font-face{font-family:\"UI Han\";font-weight:400;font-display:swap;src:url(rounded-Regular-eecdc884e9.woff2) format(\"woff2\")}\n@font-face{font-family:\"UI Han\";font-weight:500 600;font-display:swap;src:url(rounded-Medium-b22598ec08.woff2) format(\"woff2\")}\n@font-face{font-family:\"UI Han\";font-weight:700 900;font-display:swap;src:url(rounded-Bold-0585c79887.woff2) format(\"woff2\")}","keep":["app-2f15caa484.js.gz","flow-Z-309feb05c3.gz","flow-X-1637ecf262.gz"]}</script>
 
 <div id="fallback">此设备的浏览器不支持 WebGL，无法显示 3D 场景。</div>
 
