@@ -299,6 +299,9 @@ html[lang=en] #deck .page .row button { font-size: 13px; padding: 0 4px; white-s
 /* 岗位名较长，字缩一号 */
 @media (min-width: 821px) { html:not([lang=en]) #deck .page .row.exterior.at button { padding: 0 1px; font-size: 12.5px; letter-spacing: -.04em; } }
 #deck .page .row.at small { display: block; margin-top: 2px; font-size: 11px; font-weight: 400; letter-spacing: 0; color: var(--mute); }
+/* 看气流时前轮回正，转向收起，说明换成一句话 */
+.thumb.steer { transition: opacity .2s, visibility .2s; } .straight .thumb.steer { opacity: 0; visibility: hidden; } .straight .sec.steer, body:not(.straight) .note.ahead { display: none; } .note.ahead { margin-top: 12px; }
+
 /* 手机转向拨轮：浮在操作台上方；面板里的同一项在手机上收起 */
 #steer { display: none; }
 @media (max-width: 820px), (max-height: 480px) {
@@ -515,7 +518,7 @@ body.puzzle #gl { touch-action: none; cursor: grab; user-select: none; -webkit-u
   <section id="ldCard"></section>
   <div class="ld-main"><span id="ldPct" aria-hidden="true">0%</span><p id="ldText" aria-live="polite"></p><div class="foot"><button id="ldPlay" type="button">开车</button><button id="ldEnter" type="button" hidden>进入展厅</button></div><p id="ldHint"></p><p id="ldNote">个人学习作品，非官方。与红牛车队及各赞助商无关，商标归各自所有者。</p><div class="track"><i id="ldBar"></i></div></div>
 </div>
-<script>window.RB22Web={"app":{"url":"app-6775d39571.js.gz","size":494287,"sha":"6775d39571e04800c786112a5496bb8d275af8c99d6d67944f533b9a3f0a34e7"},"plain":{"url":"app-0a42898f79.js","size":1351774,"sha":"0a42898f79634760bd1f661b9b4d47a7516306be9eb80942b68b3521b81743bf"},"fonts":"@font-face{font-family:\"UI Han\";font-weight:400;font-display:swap;src:url(rounded-Regular-d99ea8bd57.woff2) format(\"woff2\")}\n@font-face{font-family:\"UI Han\";font-weight:500 600;font-display:swap;src:url(rounded-Medium-021ae74313.woff2) format(\"woff2\")}\n@font-face{font-family:\"UI Han\";font-weight:700 900;font-display:swap;src:url(rounded-Bold-dfbf682696.woff2) format(\"woff2\")}","keep":["app-6775d39571.js.gz","flow-Z-1c3bd8e3cf.gz","flow-X-c2a5406154.gz"]}</script>
+<script>window.RB22Web={"app":{"url":"app-7b73ba3439.js.gz","size":494528,"sha":"7b73ba343971593112362a73a3ec39e6e932e870c7bc17c8c909703141509f88"},"plain":{"url":"app-eda1fa85ec.js","size":1352395,"sha":"eda1fa85ecc4e093fb3eb2ebcbd0893bc9cd0c64e3cdf27c5462e26356677fbe"},"fonts":"@font-face{font-family:\"UI Han\";font-weight:400;font-display:swap;src:url(rounded-Regular-d99ea8bd57.woff2) format(\"woff2\")}\n@font-face{font-family:\"UI Han\";font-weight:500 600;font-display:swap;src:url(rounded-Medium-021ae74313.woff2) format(\"woff2\")}\n@font-face{font-family:\"UI Han\";font-weight:700 900;font-display:swap;src:url(rounded-Bold-dfbf682696.woff2) format(\"woff2\")}","keep":["app-7b73ba3439.js.gz","flow-Z-1c3bd8e3cf.gz","flow-X-c2a5406154.gz"]}</script>
 
 <div id="fallback">此设备的浏览器不支持 WebGL，无法显示 3D 场景。</div>
 
