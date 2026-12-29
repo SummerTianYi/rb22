@@ -121,7 +121,7 @@ button.lang::after { content: ""; display: inline-block; width: 5px; height: 5px
 
 /* 小地图与仪表 */
 #ldClock, #ldDash { --wall-3: #2f4a7e; } /* 没亮的灯格，在队色底上要看得见 */
-#ldMap { position: absolute; left: var(--pad); bottom: calc(var(--pad) + 14px); width: clamp(132px, 18vw, 266px); padding: 8px; background: var(--team-deep); border-radius: var(--r-lg); } #ldMap path { fill: none; stroke: #fff; stroke-width: 22; stroke-linejoin: round; } #ldMe { fill: var(--team); stroke: #fff; stroke-width: 16; } #ldFoe { fill: var(--best); stroke: var(--team-deep); stroke-width: 10; }
+#ldMap { position: absolute; left: var(--pad); bottom: calc(var(--pad) + 14px); width: clamp(120px, 17vw, 250px); overflow: visible; } #ldMap path { fill: none; stroke: #fff; stroke-width: 16; stroke-linejoin: round; } #ldMap .rim { stroke: var(--wall); stroke-width: 48; } #ldMe { fill: var(--team); stroke: #fff; stroke-width: 12; } #ldFoe { fill: var(--best); stroke: var(--wall); stroke-width: 10; }
 #ldDash { position: absolute; right: var(--pad); bottom: calc(var(--pad) + 14px); width: clamp(190px, 20vw, 280px); padding: 14px 18px; background: var(--team-deep); border-radius: var(--r-lg); }
 #ldLeds { display: flex; justify-content: space-between; gap: 3px; margin-bottom: 12px; } #ldLeds i { flex: 0 1 12px; aspect-ratio: 1; border-radius: 50%; background: var(--wall-3); } #ldLeds i.on { background: #22d06a; } #ldLeds i.on:nth-child(n+6) { background: #ff2a40; } #ldLeds i.on:nth-child(n+10) { background: #3f7dff; }
 #ldDash .plate { display: flex; align-items: center; gap: 16px; } #ldGear { min-width: 1.05em; padding: 4px 0 2px; font-size: clamp(42px, 4.4vw, 62px); line-height: .92; text-align: center; color: var(--wall); background: #fff; border-radius: var(--r); } #ldSpeed { flex: 1; } #ldSpeed b { display: block; font-size: clamp(32px, 3.4vw, 46px); font-weight: 600; line-height: 1; } #ldSpeed span { font: 500 13px var(--cond); color: var(--mute); }
@@ -150,12 +150,12 @@ button.lang::after { content: ""; display: inline-block; width: 5px; height: 5px
   #ldClock { min-width: 190px; padding: 10px 14px 12px; } #ldClock p { gap: 9px; font-size: 13px; } #ldBest { display: none; } #ldCall { top: 30%; } #ldLights { top: 21%; }
   :is([data-state="idle"], [data-state="over"]) .ld-main { grid-template-columns: auto minmax(0, 1fr); gap: 2px 16px; padding: 16px 16px calc(14px + env(safe-area-inset-bottom, 0px)); } #ldPct { font-size: 46px; } #ldText { font-size: 17px; } :is([data-state="idle"], [data-state="over"]) .foot { grid-area: 3 / 1 / 4 / 3; margin-top: 12px; } :is([data-state="idle"], [data-state="over"]) .foot button { flex: 1; } #ldNote { margin-top: 10px; line-height: 1.5; }
   #ldCard { top: calc(var(--pad) + 56px); padding: 16px 18px; transform: translate(0, 16px); } [data-state="over"] #ldCard { transform: none; } #ldCard h2 { font-size: 48px; } #ldCard li { padding: 7px 0; }
-  :is([data-state="grid"], [data-state="run"]) .ld-main { padding-bottom: 168px; } :is([data-state="grid"], [data-state="run"]) #ldHint:not(:empty) { max-width: calc(100% - 32px); } #ldDash { width: 178px; padding: 10px 12px; } #ldMap { width: min(132px, 100vw - 218px); } #ldDash .plate { gap: 10px; }
+  :is([data-state="grid"], [data-state="run"]) .ld-main { padding-bottom: 168px; } :is([data-state="grid"], [data-state="run"]) #ldHint:not(:empty) { max-width: calc(100% - 32px); } #ldDash { width: 178px; padding: 10px 12px; } #ldMap { width: 128px; } #ldDash .plate { gap: 10px; }
 }
 @media (max-height: 480px) {
   #ldClock { padding: 8px 14px 10px; } #ldClock b { font-size: 30px; } #ldLights { top: 12%; } #ldLights i { width: 30px; } #ldCall { top: 24%; font-size: 26px; } #ldPct { font-size: 44px; } .ld-main { padding-top: 12px; padding-bottom: 8px; } #loader .foot button { min-height: 44px; } #ldHint { font-size: 13px; } #ldNote { margin-top: 4px; }
   #ldCard { top: 10px; padding: 10px 18px; width: 300px; transform: translate(24px, 0); } [data-state="over"] #ldCard { transform: none; } #ldCard h2 { font-size: 36px; margin: 2px 0; } #ldCard ul { margin: 6px 0 4px; } #ldCard li { padding: 3px 0; } #ldCard li b { font-size: 16px; } #ldCard .more { display: none; } [data-state="over"] .ld-tools { right: auto; left: var(--pad); }
-  :is([data-state="grid"], [data-state="run"]) #ldHint:not(:empty) { max-width: 340px; } #ldMap { width: 132px; } #ldDash { width: 184px; padding: 8px 12px; } #ldGear { font-size: 38px; } #ldSpeed b { font-size: 28px; } .pedals { height: 40px; } #ldLeds { margin-bottom: 8px; }
+  :is([data-state="grid"], [data-state="run"]) #ldHint:not(:empty) { max-width: 340px; } #ldMap { width: 124px; } #ldDash { width: 184px; padding: 8px 12px; } #ldGear { font-size: 38px; } #ldSpeed b { font-size: 28px; } .pedals { height: 40px; } #ldLeds { margin-bottom: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { #ldCall.on { animation: none; } #ldCard, #ldLights { transition: none; } }
 
@@ -524,7 +524,7 @@ body.puzzle #gl { touch-action: none; cursor: grab; user-select: none; -webkit-u
   <div id="ldClock" aria-hidden="true"><b>0:00.000</b><p><i id="ldGap"></i><span id="ldPole"></span><span id="ldBest"></span></p><div id="ldSec"><i></i><i></i><i></i></div></div>
   <div id="ldLights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   <p id="ldCall" aria-live="polite"></p>
-  <svg id="ldMap" viewBox="-60 -60 1750 1010" aria-hidden="true"><path/><circle id="ldFoe" r="36"/><circle id="ldMe" r="52"/></svg>
+  <svg id="ldMap" viewBox="-60 -60 1750 1010" aria-hidden="true"><path class="rim"/><path/><circle id="ldFoe" r="30"/><circle id="ldMe" r="40"/></svg>
   <div id="ldDash" aria-hidden="true"><div id="ldLeds"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="plate"><b id="ldGear">N</b><p id="ldSpeed"><b>0</b><span>KM/H</span></p><div class="pedals"><i id="ldStop"></i><i id="ldGas"></i></div></div></div>
   <section id="ldCard"></section>
   <div class="ld-main"><span id="ldPct" aria-hidden="true">0%</span><p id="ldText" aria-live="polite"></p><div class="foot"><button id="ldPlay" type="button">开车</button><button id="ldEnter" type="button" hidden>进入展厅</button></div><p id="ldHint"></p><p id="ldNote">个人学习作品，非官方。与红牛车队及各赞助商无关，商标归各自所有者。</p><div class="track"><i id="ldBar"></i></div></div>
